@@ -28,7 +28,7 @@ export function MiniLanding({ className }: { className?: string }) {
         ))}
       </div>
       <motion.div
-        className="h-[34%] rounded-xl bg-gradient-to-br from-[#f5d77a]/70 to-brand/60"
+        className="h-[34%] rounded-xl bg-gradient-to-br from-[#6EA5FF]/70 to-brand/60"
         animate={on ? { opacity: [0.7, 1, 0.7] } : undefined}
         transition={loop(3)}
       />
@@ -60,7 +60,7 @@ export function MiniBars({ className }: { className?: string }) {
       {alturas.map((a, i) => (
         <motion.span
           key={i}
-          className="flex-1 rounded-t-lg bg-gradient-to-t from-brand/50 to-[#f5d77a]"
+          className="flex-1 rounded-t-lg bg-gradient-to-t from-brand/50 to-[#6EA5FF]"
           // so transform (barato): altura fixa e escala vertical
           style={{ height: "96%", originY: 1, scaleY: a[0] / 96 }}
           animate={on ? { scaleY: a.map((v) => v / 96) } : undefined}
@@ -94,7 +94,7 @@ export function MiniFlow({ className }: { className?: string }) {
       <div className="absolute left-[9%] right-[9%] top-1/2 h-px -translate-y-1/2 bg-white/25" />
       {on && (
         <motion.span
-          className="absolute top-1/2 h-2.5 w-2.5 -translate-y-1/2 rounded-full bg-white shadow-[0_0_16px_4px_rgba(245,215,122,.9)]"
+          className="absolute top-1/2 h-2.5 w-2.5 -translate-y-1/2 rounded-full bg-white shadow-[0_0_16px_4px_rgba(110,165,255,.9)]"
           animate={{ left: ["9%", "91%"] }}
           transition={{ duration: 2.6, repeat: Infinity, ease: "easeInOut", repeatDelay: 0.4 }}
         />
@@ -106,7 +106,7 @@ export function MiniFlow({ className }: { className?: string }) {
           animate={on ? { y: [0, -4, 0] } : undefined}
           transition={loop(3, i * 0.4)}
         >
-          <span className="h-2.5 w-2.5 rounded-full bg-[#f5d77a]" />
+          <span className="h-2.5 w-2.5 rounded-full bg-[#6EA5FF]" />
         </motion.span>
       ))}
     </div>

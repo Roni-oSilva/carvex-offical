@@ -42,13 +42,13 @@
   },
   "_sobre_whatsapp": "O campo whatsapp é SÓ NÚMEROS e precisa começar com 55 (código do Brasil), depois o DDD, depois o número: 55 + 91 + 981902529. Sem o 55 o link não funciona. O whatsappVisivel é só como aparece escrito na tela.",
   "cores": {
-    "principal": "#d4a017",
-    "fundo": "#120D02",
+    "principal": "#0868F7",
+    "fundo": "#02050A",
     "texto": "#FFFFFF",
-    "destaque": "#E6D5A8"
+    "destaque": "#9CA8BA"
   },
   "hero": {
-    "etiqueta": "Marabá · Pará · Brasil inteiro",
+    "etiqueta": "Pará · atendimento em todo o Brasil",
     "titulo": "Tecnologia que trabalha por você.",
     "descricao": "Painéis, automações e páginas que trazem cliente.",
     "reforco": "Feito por quem viveu planilha travando e relatório refeito à mão.",
